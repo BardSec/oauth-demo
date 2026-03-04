@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# env/secrets
+.env
+.env.*
+
+# logs
+*.log
+
+# dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
